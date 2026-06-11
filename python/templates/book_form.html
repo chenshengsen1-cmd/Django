@@ -1,0 +1,69 @@
+{page_title}
+{top_alert}
+<div class="grid grid--2">
+<form class="card card--pad form" method="post" action="{action_url}">
+
+<div class="field"><label class="label" for="title">Название</label>
+<input class="input" id="title" name="title" value="{title_val}" placeholder="Например: Три тела" required>
+{title_error}</div>
+
+<div class="field"><label class="label" for="description">Описание</label>
+<textarea class="textarea" id="description" name="description" rows="3" placeholder="Краткое описание книги...">{desc_val}</textarea></div>
+
+<div class="field"><label class="label" for="image_url">URL обложки</label>
+<input class="input" id="image_url" name="image_url" value="{image_url_val}" placeholder="https://..."></div>
+
+<div class="field"><label class="label" for="author_id">Автор</label>
+<select class="select" id="author_id" name="author_id" required><option value="">Выберите</option>{author_options}</select>
+{author_error}</div>
+
+<div class="field"><label class="label" for="published_date">Дата публикации</label>
+<input class="input" id="published_date" type="date" name="published_date" value="{date_val}">
+{date_error}</div>
+
+<div class="grid grid--2">
+<div class="field"><label class="label" for="pages">Страниц</label>
+<input class="input" id="pages" type="number" name="pages" value="{pages_val}" min="1" max="20000" required>
+{pages_error}</div>
+<div class="field"><label class="label" for="rating">Оценка (0–10)</label>
+<input class="input" id="rating" type="number" name="rating" value="{rating_val}" min="0" max="10" step="0.1" required>
+{rating_error}</div>
+</div>
+
+<div class="grid grid--2">
+<div class="field"><label class="label" for="price">Цена</label>
+<input class="input" id="price" type="number" name="price" value="{price_val}" min="0" max="1000000" step="0.01">
+{price_error}</div>
+<div class="field"><label class="label" for="stock">В наличии (шт.)</label>
+<input class="input" id="stock" type="number" name="stock" value="{stock_val}" min="0" max="1000000">
+{stock_error}</div>
+</div>
+
+<div class="field"><label class="label" for="status">Статус (enum)</label>
+<select class="select" id="status" name="status" required>
+<option value="PUBLISHED" {status_selected_pub}>PUBLISHED</option>
+<option value="DRAFT" {status_selected_draft}>DRAFT</option>
+</select>{status_error}</div>
+
+<div class="field"><label class="check"><input type="checkbox" name="is_featured" {featured_checked}><span>Избранное (булево)</span></label></div>
+<div class="field"><label class="check"><input type="checkbox" name="is_published" {published_checked}><span>Опубликовано (булево)</span></label></div>
+
+<div class="field"><div class="label">Теги (многие-ко-многим)</div>
+<div class="checks">{tag_checkboxes}{no_tags_msg}</div>
+<div class="hint">Можно выбрать существующие теги и/или указать новые (через запятую) — они будут созданы и привязаны.</div>
+</div>
+
+<div class="field"><label class="label" for="new_tags">Новые теги (необязательно)</label>
+<input class="input" id="new_tags" name="new_tags" value="{new_tags_val}" placeholder="Например: премия, рекомендация">
+</div>
+
+<button class="btn btn--primary" type="submit">Сохранить</button>
+</form>
+
+<div class="card card--pad">
+<div class="h2">Дополнительно: новые теги</div>
+<div class="muted">Укажите несколько тегов через запятую — при сохранении книги они будут автоматически созданы и привязаны.</div>
+<div class="spacer"></div>
+<div class="callout"><div class="callout__title">Подсказка</div><div class="callout__body">Например: премия, рекомендация. Система создаст отсутствующие теги и установит связь многие-ко-многим.</div></div>
+</div>
+</div>

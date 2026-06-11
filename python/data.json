@@ -1,0 +1,73 @@
+{
+  "authors": [
+    {
+      "id": 1,
+      "name": "Лев Толстой",
+      "birth_date": "1828-09-09",
+      "is_active": 1,
+      "reputation": 10,
+      "created_at": "2026-06-07 16:28:32",
+      "updated_at": "2026-06-07 16:28:32"
+    }
+  ],
+  "author_profiles": [
+    {
+      "id": 1,
+      "author_id": 1,
+      "website": "https://ru.wikipedia.org/wiki/Толстой,_Лев_Николаевич",
+      "bio": "Русский писатель, автор романа «Война и мир».",
+      "preferred_genre": "FANTASY"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "author_id": 1,
+      "title": "Война и мир",
+      "description": "Роман-эпопея, описывающий русское общество в эпоху войн против Наполеона в 1805–1812 годах.",
+      "published_date": "1869-01-01",
+      "pages": 1225,
+      "rating": 9.5,
+      "price": 450.0,
+      "stock": 15,
+      "status": "PUBLISHED",
+      "is_featured": 1,
+      "is_published": 1,
+      "image_url": "https://covers.openlibrary.org/b/id/8234031-L.jpg",
+      "created_at": "2026-06-07 16:28:32",
+      "updated_at": "2026-06-07 16:28:32"
+    }
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "name": "Классика"
+    },
+    {
+      "id": 2,
+      "name": "Фантастика"
+    },
+    {
+      "id": 3,
+      "name": "Детектив"
+    },
+    {
+      "id": 4,
+      "name": "История"
+    },
+    {
+      "id": 5,
+      "name": "Новинка"
+    }
+  ],
+  "book_tags": [
+    {
+      "book_id": 1,
+      "tag_id": 1
+    },
+    {
+      "book_id": 1,
+      "tag_id": 4
+    }
+  ]
+}

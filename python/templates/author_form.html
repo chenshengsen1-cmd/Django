@@ -1,0 +1,19 @@
+{page_title}
+<form class="card card--pad form form--narrow" method="post" action="{action_url}">
+
+<div class="field"><label class="label" for="name">Имя</label>
+<input class="input" id="name" name="name" value="{name_val}" required>
+{name_error}</div>
+
+<div class="field"><label class="label" for="birth_date">Дата рождения</label>
+<input class="input" id="birth_date" type="date" name="birth_date" value="{date_val}">
+{date_error}</div>
+
+<div class="field"><label class="label" for="reputation">Репутация (число)</label>
+<input class="input" id="reputation" type="number" name="reputation" min="0" max="100000" value="{rep_val}">
+{rep_error}</div>
+
+<div class="field"><label class="check"><input type="checkbox" name="is_active" {checked_attr}><span>Активен (булево)</span></label></div>
+
+<div class="row"><a class="btn" href="/authors">Назад</a><button class="btn btn--primary" type="submit">Сохранить</button></div>
+</form>
